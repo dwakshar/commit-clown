@@ -3,7 +3,6 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 
 import { GitHubSignInButton } from "@/src/components/auth/GitHubSignInButton";
-import { HumoraWidgetSection } from "@/src/components/auth/HumoraWidgetSection";
 import { HeroCanvas } from "@/src/components/ui/HeroCanvas";
 import { RevealGrid } from "@/src/components/ui/RevealGrid";
 import { createClient } from "@/utils/supabase/server";
@@ -1001,8 +1000,6 @@ export default async function Home({
       {/* ═══════════════════════════════════════════════
           FINAL CTA
           ═══════════════════════════════════════════════ */}
-      <HumoraWidgetSection />
-
       <section className="relative px-6 py-36 overflow-hidden border-b border-[var(--b0)]">
         {/* ── Layer 1: Game screenshot background ── */}
         <div
